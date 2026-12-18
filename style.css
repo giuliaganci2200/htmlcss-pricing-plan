@@ -1,0 +1,234 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 50px 40px;
+}
+
+/*--Intestazione pagina--*/
+header {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+
+.title {
+    h1 {
+        font-size: 42px;
+    }
+
+    p {
+        margin-top: 10px;
+        font-size: 8px;
+        color: rgb(130, 128, 128);
+    }
+}
+
+/*--Switch--*/
+.switch {
+    display: inline-flex;
+    width: 40px;
+    height: 20px;
+    vertical-align: middle;
+    position: relative;
+}
+
+.container-switch {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.switch input {
+    display: none;
+
+}
+
+.slider {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+    border: 2px solid rgb(0, 0, 0);
+    top: 1px;
+    left: 22px;
+}
+
+#yearly .slider {
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 2px solid gray;
+}
+
+#yearly .slider::before {
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 2px solid gray;
+    top: -1px;
+    left: -2px;
+}
+
+span {
+    font-size: 12px;
+}
+
+/*--Card--*/
+
+.card-pricing {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.basic {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 30px;
+    padding: 40px 30px;
+    width: 320px;
+    height: 550px;
+    color: rgb(0, 0, 0);
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+}
+
+.basic:last-child {
+    flex: 1 1 320px;
+    width: 320px;
+    max-width: 660px;
+    min-width: 320px;
+}
+
+.title {
+    line-height: 0.9;
+
+    p {
+        font-size: 10px;
+        color: grey;
+    }
+}
+
+.price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 10px;
+
+    h2 {
+        font-size: 50px;
+
+    }
+
+    h2::before {
+        content: "$ ";
+        font-size: 20px;
+    }
+
+    h2::after {
+        display: inline-flex;
+        flex-wrap: nowrap;
+        content: " /mo";
+        font-size: 20px;
+        font-weight: 300;
+
+    }
+
+    .percent {
+        width: 60px;
+        height: 25px;
+        border: none;
+        border-radius: 5px;
+        color: black;
+        background-color: rgb(217, 214, 214);
+    }
+}
+
+.price span {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 15px;
+}
+
+.choose-plan {
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    background-color: #6625fb;
+    color: rgb(255, 255, 255);
+    border: none;
+    font-weight: 800;
+}
+
+
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 12px;
+    list-style: none;
+}
+
+.basic:last-child ul {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    column-gap: 30px;
+    min-width: 0;
+}
+
+.basic:last-child li {
+    flex: 1 1 220px;
+}
+
+li {
+    display: flex;
+    column-gap: 20px;
+    align-items: center;
+    font-size: 15px;
+
+}
+
+.check::before {
+    content: "\2713";
+    font-size: 20px;
+}
+
+.no::before {
+    content: "\2715";
+    font-size: 20px
+}
+
+#professional {
+    background-color: #6625fb;
+    color: #ffffff;
+
+    .choose-plan {
+        background-color: #ffffff;
+        color: #6625fb;
+        font-weight: 800;
+    }
+
+    p {
+        color: #ffffff;
+    }
+}
