@@ -115,8 +115,8 @@ span {
 .basic:last-child {
     flex: 1 1 320px;
     width: 320px;
-    max-width: 660px;
     min-width: 320px;
+    max-width: calc((100vw - 740px) * 1000);
 }
 
 .title {
